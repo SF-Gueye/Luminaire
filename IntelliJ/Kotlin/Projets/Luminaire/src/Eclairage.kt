@@ -1,4 +1,4 @@
-interface Eclairage {
+open interface Eclairage {
     fun allumer()
     fun eteindre()
     fun intensifier()
